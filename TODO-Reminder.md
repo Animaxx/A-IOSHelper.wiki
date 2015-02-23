@@ -1,0 +1,13 @@
+- [x] Reflect Data Model.
+
+- [ ] Reflect Data Model to JSON.
+
+- [ ] Reflect NSNumber properties.
+
+- [ ] Reflect model with sqlite.
+
+- [ ] Animation helper
+
+- [ ] UI Helper - quick selector.
+
+- [ ] REST Request with OAuth
