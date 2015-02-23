@@ -64,3 +64,38 @@
 **Screen Helper**
 * CurrectWidth
 * CurrectHeight
+
+**Reflection Helper**
+* GetClass
+* Properties
+* CreateObject
+
+**Data Model Helper**
+* Serialize
+* Deserialize
+
+**Sqlite Wrapper**
+* OpenConnetion
+* CloseConnetion
+* DBPath
+* ExecuteQuery
+* SearchForDataset
+* GetValueFromQuery
+* TableExist
+* lastInsertId
+
+**Alert Helper**
+* A_SystemAlert
+
+**Datetime Helper**
+* Today
+* Yesterday
+* Tomorrow
+* ThisWeek
+* LastWeek
+* ThisMonth
+* LastMonth
+
+**Animation Helper**
+
+
