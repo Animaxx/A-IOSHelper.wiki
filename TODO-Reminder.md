@@ -6,6 +6,8 @@
 
 - [ ] Reflect model with sqlite.
 
+- [ ] Cache
+
 - [ ] Animation helper
 
 - [ ] UI Helper - quick selector.
